@@ -1,0 +1,7 @@
+=================
+Create a New Page
+=================
+
+It is a good idea to separate each *distinct* step through a new chapter.
+
+The **RST** tags are available on the Learningxinyminutes_ learnxinyminutes.com/docs/rst/ site. 
