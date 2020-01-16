@@ -1,7 +1,7 @@
 Checking out 
 =============
 
-Creating a hierarchy
+Creating a hierarchy_ `Sections and Hierarchies`
 --------------------
 
 Trying out Lists
