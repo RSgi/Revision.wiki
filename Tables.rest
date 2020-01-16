@@ -1,0 +1,17 @@
+###############################
+Simple and Nested Tables
+###############################
+
+A space has to be given after every row entry for it to work. I gave lot of blank spaces to see if Senior Developer can come in one row but it did not work.
+
+================      =====================
+Name                    Title              
+================      =====================
+Ram                    Manager
+    
+Sitaram                Senior Developer 
+
+Sita                   CEO
+================      =====================  
+
+   
