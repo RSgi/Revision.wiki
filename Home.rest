@@ -1,0 +1,8 @@
+This is my learning Wiki!
+=========================
+
+I have selected the _reStructured\  \Text_  mode to start with. 
+
+Let me try out some of the simple tags in separate sections and pages.
+
+
