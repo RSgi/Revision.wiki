@@ -1,0 +1,30 @@
+Lists and Sublists
+------------------
+
+Let us create a two level bulleted list of colors:
+
+* Red
+   * Pink
+   * Scarlett
+   * Maroon
+* Green
+   * Cyan
+   * Parrot Green
+
+Let us also have a numbered list
+
+#. Fill water
+
+     #. Open Bottle
+     #. Keep bottle under the tap
+     #. Open the tap and fill water
+     #. Close the tap when bottle is full.
+     #. Take away the bottle and close it with cap.
+
+#. Cool the water
+
+    1. Take the water bottle.
+    2. Open the fridge
+    3. Keep the bottle in the vertical compartment in the door.
+    4. Shut the fridge.
+
