@@ -3,13 +3,16 @@ Logical Order of Learning
 
 Home_
 
-`Section Headings`_
+
 
 `Lists and sub lists`_ 
-
+`Section Headings`_
+`Simple Tables`_
 
 .. _Home: https://github.com/RSgi/Revision/wiki
 
 .. _Section Headings: https://github.com/RSgi/Revision/wiki/Sections-and-Hierarchies
 
 .. _Lists and sub lists: https://github.com/RSgi/Revision/wiki/Lists
+
+.. _Simple Tables: https://github.com/RSgi/Revision/wiki/Tables
