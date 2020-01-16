@@ -3,10 +3,10 @@ Logical Order of Learning
 
 Home_
 
-
-
 `Lists and sub lists`_ 
+
 `Section Headings`_
+
 `Simple Tables`_
 
 .. _Home: https://github.com/RSgi/Revision/wiki
