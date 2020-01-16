@@ -1,2 +1,8 @@
 Checking out 
 =============
+
+Creating a hierarchy
+--------------------
+
+Trying out Lists
+----------------
