@@ -1,0 +1,20 @@
++++++++++++++++++++++++
+1. Basic Formatting
++++++++++++++++++++++++
+
+1.1 SECOND level
+*****************
+
+1.1.1 SECOND level
+###################
+
+Second and Third seem to be the same font.
+Seems the underline style used above has been assumed as the style for all the headings.
+
+This one?
+============
+
+There seems to be a HR under the fourth heading. Adding text to check it out.
+If I start the text after a few spaces, the underline becomes a horizontal rule
+
+
